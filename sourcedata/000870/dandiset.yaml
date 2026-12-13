@@ -1,0 +1,52 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.4/context.json
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Li, Yueming (2024) Wild-type rat retina responses to white light stimulation
+  recorded by microelectrode array (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000870/draft
+contributor:
+- awardNumber: 1 R21 EY 035437-01
+  name: National Institutes of Health (NIH)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- affiliation: []
+  email: liym@bu.edu
+  includeInCitation: true
+  name: Li, Yueming
+  roleName:
+  - dcite:ContactPerson
+  - dcite:DataCollector
+  - dcite:Researcher
+  schemaKey: Person
+dateCreated: '2024-01-17T05:56:48.189035+00:00'
+description: Wild-type rat retina responses were recorded to the stimulation of the
+  white light for a duration of 1 s. The stimulation started at the 5th second and
+  repeated every 10 s within a 1-minute recording.
+ethicsApproval: []
+id: DANDI:000870/draft
+identifier: DANDI:000870
+keywords:
+- Rat retina
+- White light stimulation
+- MEA
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000870/versions/draft/assets/
+name: Wild-type rat retina responses to white light stimulation recorded by microelectrode
+  array
+protocol: []
+relatedResource: []
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.4
+studyTarget: []
+url: https://dandiarchive.org/dandiset/000870/draft
+version: draft
+wasGeneratedBy: []
